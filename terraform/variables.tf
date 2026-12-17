@@ -5,10 +5,10 @@ variable "aws_region" {
 
 variable "ami_id" {
   description = "AMI ID for the EC2 instance"
-  default     = "ami-03db9d0d2480429f1"
+  default     = "i-06d2d38fc2aa71cee"
 }
 
 variable "instance_type" {
   description = "Instance type for the EC2 instance"
-  default     = "c7i-flex.large"
+  default     = "m7i-flex.large"
 }
