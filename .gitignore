@@ -9,3 +9,7 @@ terraform/terra-key.pub
 **/.terraform/
 *.tfstate
 *.tfstate.*
+
+**/.terraform/
+*.tfstate
+*.tfstate.*
