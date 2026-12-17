@@ -1,0 +1,7 @@
+
+# Terraform sensitive files
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform/terra-key
+terraform/terra-key.pub
